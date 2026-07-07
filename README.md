@@ -1,35 +1,47 @@
-# Project Setup Instructions
+# 🚀 Project Setup Instructions
 
-## Installation Steps
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,vscode,git,github" />
+</p>
 
-1. **Open terminal**
+---
 
-2. **Create a Python virtual environment**
-   ```
-   python -m venv venv
-   ```
+## 📦 Installation Steps
 
-3. **Activate virtual environment**
-   ```
-   .\venv\Scripts\activate.bat
-   ```
+### 1. Open a terminal
 
-4. **Install required packages**
-   ```
-   pip install -r requirements.txt
-   ```
+### 2. Create a Python virtual environment
 
-5. **Run the application**
-   ```
-   python app.py
-   ```
+```bash
+python -m venv venv
+```
 
-## Demo Users
+### 3. Activate the virtual environment
+
+```bash
+.\venv\Scripts\activate.bat
+```
+
+### 4. Install the required packages
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Run the application
+
+```bash
+python app.py
+```
+
+---
+
+## 👥 Demo Users
 
 | Role | Username | Password |
 |------|----------|----------|
-| Admin | admin | admin |
-| Student | akram | akram |
-| Teacher | islam | islam |
-| Doctor | doctor | doctor |
-| ATS | ats | ats |
+| 👑 Admin | admin | admin |
+| 🎓 Student | akram | akram |
+| 👨‍🏫 Teacher | islam | islam |
+| 🩺 Doctor | doctor | doctor |
+| 🏢 ATS | ats | ats |
